@@ -1,4 +1,5 @@
 Project Title: Cyclone Shelter Accessibility Satisfaction Index (CSASI) for Coastal Bangladesh
+
 Client: Professor, Department of Geography and Environment, University of Dhaka
 Location: Coastal Areas of Bangladesh
 Objective: To develop a quantitative index that measures the satisfaction of vulnerable coastal populations with their access to cyclone shelters, moving beyond simple distance-based analysis.
